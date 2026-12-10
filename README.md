@@ -1,11 +1,10 @@
-[README.md](https://github.com/user-attachments/files/36180617/README.md)
+
 # ETL_Conveyer_Kursovaya# Автоматизированный потоковый ETL-конвейер
 
 Проект реализует последовательность Extract → Transform → Load для табличных файлов **CSV и XLSX**. Обработка выполняется блоками, а промежуточные данные хранятся во временной дисковой базе SQLite. Исходный файл не изменяется.
 
 ## Архитектура
 
-![Архитектура потокового ETL-конвейера](docs/architecture.png)
 
 Исходники схемы доступны в `docs/architecture.dot` и `docs/architecture.mmd`.
 
